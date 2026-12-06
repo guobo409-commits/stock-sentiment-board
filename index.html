@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f17">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="舆情预警台">
+<meta name="robots" content="noindex,nofollow">
+<title>43 股舆情预警台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Cpath d='M10 44l12-14 10 8 20-22' stroke='%2331d0aa' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-l">
+    <button id="back" class="icon-btn hidden" aria-label="返回">‹</button>
+    <div>
+      <div class="brand" id="title">43 股舆情预警台</div>
+      <div class="sub" id="subtitle">加载中…</div>
+    </div>
+  </div>
+  <button id="refresh" class="icon-btn" aria-label="刷新">⟳</button>
+</header>
+<main id="app"><div class="loading">加载数据…</div></main>
+<nav class="tabs">
+  <a href="#/" data-tab="home"><span>◎</span>总览</a>
+  <a href="#/list" data-tab="list"><span>☰</span>个股</a>
+  <a href="#/alerts" data-tab="alerts"><span>⚑</span>预警</a>
+  <a href="#/reports" data-tab="reports"><span>✎</span>晨报</a>
+</nav>
+<script src="vendor/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
